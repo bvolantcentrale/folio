@@ -1,8 +1,7 @@
-
 ---
 layout: course
 title: Railway Development and Decarbonization
-description: Lecture on railway transport development and decarbonization pathways.
+description: Guest lecture for third-year engineering students at ESTACA on how rail networks can reduce emissions.
 instructor: Benoît Volant
 year: 2025
 location: ESTACA, France

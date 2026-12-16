@@ -2,7 +2,6 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-
 title: blank
 first_name: Benoît
 middle_name:
@@ -32,7 +31,6 @@ baseurl: /folio
 last_updated: true
 impressum_path:
 back_to_top: true
-
 
 # -----------------------------------------------------------------------------
 # Theme
@@ -80,8 +78,6 @@ al_folio:
     source: al-org-dev/distill-template#al-folio
     allow_remote_loader: false
   features:
-    cv:
-      enabled: true
     distill:
       enabled: true
   compat:
@@ -152,7 +148,7 @@ lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
   enabled: true
@@ -178,21 +174,7 @@ giscus:
 disqus_shortname: al-folio # put your disqus shortname
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
-# External sources.
-# If you have blog posts published on medium.com or other external sources,
-# you can display them in your blog by adding a link to the RSS feed.
-# Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -253,7 +235,25 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
+  # Keep the starter examples out of the portfolio and its search index.
+  - _books/
+  - _news/
+  - _posts/
   - _pages/about_einstein.md
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/dropdown.md
+  - _pages/news.md
+  - _pages/plugins.md
+  - _pages/profiles.md
+  - assets/html/relativity.html
+  - assets/json/resume.json
+  - assets/jupyter/blog.ipynb
+  - assets/pdf/example_pdf.pdf
+  - assets/plotly/demo.html
+  - assets/rendercv/
+  - requirements.txt
+  - test/
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -293,7 +293,6 @@ plugins:
   # al-folio plugins
   - al_folio_core
   - al_icons
-  - al_folio_cv
   - al_folio_distill
   - al_folio_upgrade
   - al_folio_bootstrap_compat
@@ -703,20 +702,4 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
-
-jsonresume:
-  - basics
-  - work
-  - education
-  - publications
-  - projects
-  - volunteer
-  - awards
-  - certificates
-  - skills
-  - languages
-  - interests
-  - references
+jekyll_get_json: []

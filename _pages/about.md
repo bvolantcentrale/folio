@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: PhD in Industrial Engineering | CentraleSupélec, Université Paris-Saclay
 
@@ -31,10 +31,10 @@ I obtained my PhD in Industrial Engineering from **CentraleSupélec, Université
 
 My research focuses on two complementary areas:
 
-- **Sustainability assessment and decision support:** I developed a parametric and prospective LCA framework coupled with multicriteria decision analysis to compare energy systems regional railway transport. My work aims to model futur systems and their uncertainty to support decision makers.
+- **Sustainability assessment and decision support.** I combine prospective, parametric LCA with multicriteria decision analysis to compare energy systems for regional rail transport. I model how future changes in these systems could affect technology choices.
 
-- **Stakeholder network modeling:** I developed a methodology to reduce risks in public-private interactions for public decision-making. Design Structure Matrix, indicators and clustering algorithms are used to reorganize stakeholders interventions.
+- **Stakeholder network modeling.** I use design structure matrices, network indicators and clustering algorithms to study how public authorities and private companies work together. My research helps identify where changes in coordination could reduce risks in public decision-making.
 
-Before my PhD, I graduated as an engineer from **ENGEES Strasbourg**, specializing in environmental and hydraulic structure and modeling engineering.
+Before my PhD, I earned an engineering degree from **ENGEES Strasbourg**, where I studied environmental engineering, hydraulic structures and modeling.
 
 My broader research interests include environmental assessment, eco-design, sustainable transportation, computational methods, and decision-support methodologies.

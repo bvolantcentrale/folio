@@ -5,3 +5,8 @@ repo_description_lines_max: 2
 
 github_repos:
   - bvolantcentrale/Defense
+
+descriptions:
+  bvolantcentrale/Defense: >-
+    PhD defense slides and Quarto source files. The presentation explores how stakeholders
+    work together and how environmental assessments guide technology choices for regional railways.

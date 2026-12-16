@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Stakeholder Network Modeling for Railway Decarbonization
-description: Network analysis, stakeholder modeling and decision process reorganization
+description: Mapping how public authorities, rail operators and other stakeholders interact across six French regions.
 importance: 2
 category: work
 related_publications: true
@@ -75,10 +75,8 @@ Its contributions include:
 
 **Tools:** Python, network modeling and visualization.
 
-
 ## Publications
 
 {% cite Volant2026WhoDecides %}
 
 {% cite Volant2024DSM %}
-

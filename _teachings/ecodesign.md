@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Project Management for an Eco-design Interface
-description: Supervision of an engineering project focused on the development of an eco-design interface.
+description: Supervision of a CentraleSupélec student team developing an interface for environmental assessment.
 instructor: Benoît Volant
 year: 2026
 location: CentraleSupélec, Université Paris-Saclay

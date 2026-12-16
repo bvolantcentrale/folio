@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Prospective LCA and Multicriteria Decision Support for Railway Decarbonization
-description: Life Cycle Assessment (LCA) and Multiple-criteria Decision Method (MCDM)
+description: Comparing train technologies under different operating conditions and future energy scenarios.
 importance: 1
 category: work
 related_publications: false
@@ -9,14 +9,14 @@ related_publications: false
 
 ## Overview
 
-The decarbonization of regional railway transport requires evaluating prospective energy technologies across their life cycles and computing their environmental impacts into technological recommendations adapted to local operating conditions.
+Regional transport authorities need to know how the environmental impacts of different train technologies vary with local operating conditions.
 
-As part of my doctoral research at **CentraleSupélec, Université Paris-Saclay**, conducted in partnership with **IKOS Consulting**, I developed a methodology combining **prospective, parametric Life Cycle Assessment (LCA)** and **Multicriteria Decision methods (MCDM)** to support public authorities in selecting low-emission railway technologies.
+During my doctoral research at **CentraleSupélec, Université Paris-Saclay**, in partnership with **IKOS Consulting**, I combined **prospective, parametric life cycle assessment (LCA)** with **multicriteria decision analysis** to help public authorities select low-emission railway technologies.
 This work combined environmental modeling, methodological development and collaboration with public stakeholders, including ADEME and regional transport authorities in Corsica.
 
 ## 1. Prospective Life Cycle Assessment of Railway Technologies
 
-I developed and led the development of prospective, parametric LCA models for regional railway energy technologies, working with research engineers and supervising four interns.
+I led the development of prospective, parametric LCA models for regional rail transport.
 
 The technologies investigated included:
 
@@ -30,7 +30,7 @@ The technologies investigated included:
 
 The models evaluate the environmental impacts of technological alternatives according to their technical configurations, operating conditions, energy consumption, infrastructure requirements and life-cycle inventories.
 
-Their parametric structure allows consistent comparisons between technologies under different railway operating conditions. It allows for adapaptability to other energetic contexts.
+By varying these parameters, we can compare technologies across rail networks and adapt the models to different energy systems.
 
 ### Prospective modeling
 
@@ -46,7 +46,7 @@ Sensitivity and uncertainty analyses were developed to identify influential para
 
 I coordinated modeling activities with engineers and supervised four interns contributing to the development of the models.
 
-My responsibilities included methodological design, defining modeling requirements, coordinating technical developments and integrating the different modeling components into a consistent assessment framework. Along the modeling itself. 
+I designed the methodology, defined the modeling requirements and integrated the models into a common assessment framework.
 
 ## 2. Multicriteria Decision Support
 

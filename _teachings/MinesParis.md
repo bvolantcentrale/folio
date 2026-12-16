@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Railway Development and Decarbonization
-description: Guest lecture on railway transport and its environmental transition.
+description: Guest lecture for third-year engineering students at Mines Paris on the environmental challenges facing the rail sector.
 instructor: Benoît Volant
 year: 2024
 location: Mines Paris, France

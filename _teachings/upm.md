@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Railway Development and Decarbonization
-description: Doctoral training on railway transport and decarbonization.
+description: Doctoral training at Universidad Politécnica de Madrid on the development and decarbonization of rail transport.
 instructor: Benoît Volant
 year: 2024
 location: Universidad Politécnica de Madrid, Spain
